@@ -1,4 +1,6 @@
-# object-tracking-demo
+﻿# object-tracking-demo
+
+**[Live demo](https://boburjon98.github.io/object-tracking-demo/)** · Track objects with stable IDs
 
 Multi-object tracking: **COCO-SSD** detections + IoU ID association across frames.
 
